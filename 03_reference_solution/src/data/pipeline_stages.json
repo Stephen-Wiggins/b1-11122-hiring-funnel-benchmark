@@ -1,0 +1,7322 @@
+[
+  {
+    "id": "REQ-1001",
+    "stage": "Applied",
+    "source": "Direct",
+    "daysInStage": 5,
+    "rubricScore": 72,
+    "headcountSlots": 2,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1002",
+    "stage": "Screen",
+    "source": "Direct",
+    "daysInStage": 11,
+    "rubricScore": 75,
+    "headcountSlots": 3,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1003",
+    "stage": "Technical",
+    "source": "Direct",
+    "daysInStage": 16,
+    "rubricScore": 78,
+    "headcountSlots": 4,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1004",
+    "stage": "Onsite",
+    "source": "Direct",
+    "daysInStage": 23,
+    "rubricScore": 81,
+    "headcountSlots": 5,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1005",
+    "stage": "Offer",
+    "source": "Direct",
+    "daysInStage": 31,
+    "rubricScore": 84,
+    "headcountSlots": 6,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1006",
+    "stage": "Applied",
+    "source": "Inbound",
+    "daysInStage": 5,
+    "rubricScore": 87,
+    "headcountSlots": 2,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1007",
+    "stage": "Screen",
+    "source": "Inbound",
+    "daysInStage": 11,
+    "rubricScore": 90,
+    "headcountSlots": 3,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1008",
+    "stage": "Technical",
+    "source": "Inbound",
+    "daysInStage": 16,
+    "rubricScore": 93,
+    "headcountSlots": 4,
+    "ageDays": 88,
+    "weekBucket": "W01",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1009",
+    "stage": "Onsite",
+    "source": "Inbound",
+    "daysInStage": 23,
+    "rubricScore": 72,
+    "headcountSlots": 5,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1010",
+    "stage": "Offer",
+    "source": "Inbound",
+    "daysInStage": 31,
+    "rubricScore": 75,
+    "headcountSlots": 6,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1011",
+    "stage": "Applied",
+    "source": "Referral",
+    "daysInStage": 5,
+    "rubricScore": 78,
+    "headcountSlots": 2,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1012",
+    "stage": "Screen",
+    "source": "Referral",
+    "daysInStage": 11,
+    "rubricScore": 81,
+    "headcountSlots": 3,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1013",
+    "stage": "Technical",
+    "source": "Referral",
+    "daysInStage": 16,
+    "rubricScore": 84,
+    "headcountSlots": 4,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1014",
+    "stage": "Onsite",
+    "source": "Referral",
+    "daysInStage": 23,
+    "rubricScore": 87,
+    "headcountSlots": 5,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1015",
+    "stage": "Offer",
+    "source": "Referral",
+    "daysInStage": 31,
+    "rubricScore": 90,
+    "headcountSlots": 6,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1016",
+    "stage": "Applied",
+    "source": "Direct",
+    "daysInStage": 5,
+    "rubricScore": 93,
+    "headcountSlots": 2,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1017",
+    "stage": "Screen",
+    "source": "Direct",
+    "daysInStage": 11,
+    "rubricScore": 72,
+    "headcountSlots": 3,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1018",
+    "stage": "Technical",
+    "source": "Direct",
+    "daysInStage": 16,
+    "rubricScore": 75,
+    "headcountSlots": 4,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1019",
+    "stage": "Onsite",
+    "source": "Direct",
+    "daysInStage": 23,
+    "rubricScore": 78,
+    "headcountSlots": 5,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1020",
+    "stage": "Offer",
+    "source": "Direct",
+    "daysInStage": 31,
+    "rubricScore": 81,
+    "headcountSlots": 6,
+    "ageDays": 80,
+    "weekBucket": "W02",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1021",
+    "stage": "Applied",
+    "source": "Inbound",
+    "daysInStage": 5,
+    "rubricScore": 84,
+    "headcountSlots": 2,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1022",
+    "stage": "Screen",
+    "source": "Inbound",
+    "daysInStage": 11,
+    "rubricScore": 87,
+    "headcountSlots": 3,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1023",
+    "stage": "Technical",
+    "source": "Inbound",
+    "daysInStage": 16,
+    "rubricScore": 90,
+    "headcountSlots": 4,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1024",
+    "stage": "Onsite",
+    "source": "Inbound",
+    "daysInStage": 23,
+    "rubricScore": 93,
+    "headcountSlots": 5,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1025",
+    "stage": "Offer",
+    "source": "Inbound",
+    "daysInStage": 31,
+    "rubricScore": 72,
+    "headcountSlots": 6,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1026",
+    "stage": "Applied",
+    "source": "Referral",
+    "daysInStage": 5,
+    "rubricScore": 75,
+    "headcountSlots": 2,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1027",
+    "stage": "Screen",
+    "source": "Referral",
+    "daysInStage": 11,
+    "rubricScore": 78,
+    "headcountSlots": 3,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1028",
+    "stage": "Technical",
+    "source": "Referral",
+    "daysInStage": 16,
+    "rubricScore": 81,
+    "headcountSlots": 4,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1029",
+    "stage": "Onsite",
+    "source": "Referral",
+    "daysInStage": 23,
+    "rubricScore": 84,
+    "headcountSlots": 5,
+    "ageDays": 72,
+    "weekBucket": "W03",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1030",
+    "stage": "Offer",
+    "source": "Referral",
+    "daysInStage": 31,
+    "rubricScore": 87,
+    "headcountSlots": 6,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1031",
+    "stage": "Applied",
+    "source": "Direct",
+    "daysInStage": 5,
+    "rubricScore": 90,
+    "headcountSlots": 2,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1032",
+    "stage": "Screen",
+    "source": "Direct",
+    "daysInStage": 11,
+    "rubricScore": 93,
+    "headcountSlots": 3,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1033",
+    "stage": "Technical",
+    "source": "Direct",
+    "daysInStage": 16,
+    "rubricScore": 72,
+    "headcountSlots": 4,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1034",
+    "stage": "Onsite",
+    "source": "Direct",
+    "daysInStage": 23,
+    "rubricScore": 75,
+    "headcountSlots": 5,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1035",
+    "stage": "Offer",
+    "source": "Direct",
+    "daysInStage": 31,
+    "rubricScore": 78,
+    "headcountSlots": 6,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1036",
+    "stage": "Applied",
+    "source": "Inbound",
+    "daysInStage": 5,
+    "rubricScore": 81,
+    "headcountSlots": 2,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1037",
+    "stage": "Screen",
+    "source": "Inbound",
+    "daysInStage": 11,
+    "rubricScore": 84,
+    "headcountSlots": 3,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1038",
+    "stage": "Technical",
+    "source": "Inbound",
+    "daysInStage": 16,
+    "rubricScore": 87,
+    "headcountSlots": 4,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1039",
+    "stage": "Onsite",
+    "source": "Inbound",
+    "daysInStage": 23,
+    "rubricScore": 90,
+    "headcountSlots": 5,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1040",
+    "stage": "Offer",
+    "source": "Inbound",
+    "daysInStage": 31,
+    "rubricScore": 93,
+    "headcountSlots": 6,
+    "ageDays": 65,
+    "weekBucket": "W04",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1041",
+    "stage": "Applied",
+    "source": "Referral",
+    "daysInStage": 5,
+    "rubricScore": 72,
+    "headcountSlots": 2,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1042",
+    "stage": "Screen",
+    "source": "Referral",
+    "daysInStage": 11,
+    "rubricScore": 75,
+    "headcountSlots": 3,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1043",
+    "stage": "Technical",
+    "source": "Referral",
+    "daysInStage": 16,
+    "rubricScore": 78,
+    "headcountSlots": 4,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1044",
+    "stage": "Onsite",
+    "source": "Referral",
+    "daysInStage": 23,
+    "rubricScore": 81,
+    "headcountSlots": 5,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1045",
+    "stage": "Offer",
+    "source": "Referral",
+    "daysInStage": 31,
+    "rubricScore": 84,
+    "headcountSlots": 6,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1046",
+    "stage": "Applied",
+    "source": "Direct",
+    "daysInStage": 5,
+    "rubricScore": 87,
+    "headcountSlots": 2,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1047",
+    "stage": "Screen",
+    "source": "Direct",
+    "daysInStage": 11,
+    "rubricScore": 90,
+    "headcountSlots": 3,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1048",
+    "stage": "Technical",
+    "source": "Direct",
+    "daysInStage": 16,
+    "rubricScore": 93,
+    "headcountSlots": 4,
+    "ageDays": 58,
+    "weekBucket": "W05",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1049",
+    "stage": "Onsite",
+    "source": "Direct",
+    "daysInStage": 23,
+    "rubricScore": 72,
+    "headcountSlots": 5,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1050",
+    "stage": "Offer",
+    "source": "Direct",
+    "daysInStage": 31,
+    "rubricScore": 75,
+    "headcountSlots": 6,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1051",
+    "stage": "Applied",
+    "source": "Inbound",
+    "daysInStage": 5,
+    "rubricScore": 78,
+    "headcountSlots": 2,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1052",
+    "stage": "Screen",
+    "source": "Inbound",
+    "daysInStage": 11,
+    "rubricScore": 81,
+    "headcountSlots": 3,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1053",
+    "stage": "Technical",
+    "source": "Inbound",
+    "daysInStage": 16,
+    "rubricScore": 84,
+    "headcountSlots": 4,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1054",
+    "stage": "Onsite",
+    "source": "Inbound",
+    "daysInStage": 23,
+    "rubricScore": 87,
+    "headcountSlots": 5,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1055",
+    "stage": "Offer",
+    "source": "Inbound",
+    "daysInStage": 31,
+    "rubricScore": 90,
+    "headcountSlots": 6,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1056",
+    "stage": "Applied",
+    "source": "Referral",
+    "daysInStage": 5,
+    "rubricScore": 93,
+    "headcountSlots": 2,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1057",
+    "stage": "Screen",
+    "source": "Referral",
+    "daysInStage": 11,
+    "rubricScore": 72,
+    "headcountSlots": 3,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1058",
+    "stage": "Technical",
+    "source": "Referral",
+    "daysInStage": 16,
+    "rubricScore": 75,
+    "headcountSlots": 4,
+    "ageDays": 51,
+    "weekBucket": "W06",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1059",
+    "stage": "Onsite",
+    "source": "Referral",
+    "daysInStage": 23,
+    "rubricScore": 78,
+    "headcountSlots": 5,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1060",
+    "stage": "Offer",
+    "source": "Referral",
+    "daysInStage": 31,
+    "rubricScore": 81,
+    "headcountSlots": 6,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1061",
+    "stage": "Applied",
+    "source": "Direct",
+    "daysInStage": 5,
+    "rubricScore": 84,
+    "headcountSlots": 2,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1062",
+    "stage": "Screen",
+    "source": "Direct",
+    "daysInStage": 11,
+    "rubricScore": 87,
+    "headcountSlots": 3,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1063",
+    "stage": "Technical",
+    "source": "Direct",
+    "daysInStage": 16,
+    "rubricScore": 90,
+    "headcountSlots": 4,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1064",
+    "stage": "Onsite",
+    "source": "Direct",
+    "daysInStage": 23,
+    "rubricScore": 93,
+    "headcountSlots": 5,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1065",
+    "stage": "Offer",
+    "source": "Direct",
+    "daysInStage": 31,
+    "rubricScore": 72,
+    "headcountSlots": 6,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1066",
+    "stage": "Applied",
+    "source": "Inbound",
+    "daysInStage": 5,
+    "rubricScore": 75,
+    "headcountSlots": 2,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1067",
+    "stage": "Screen",
+    "source": "Inbound",
+    "daysInStage": 11,
+    "rubricScore": 78,
+    "headcountSlots": 3,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1068",
+    "stage": "Technical",
+    "source": "Inbound",
+    "daysInStage": 16,
+    "rubricScore": 81,
+    "headcountSlots": 4,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1069",
+    "stage": "Onsite",
+    "source": "Inbound",
+    "daysInStage": 23,
+    "rubricScore": 84,
+    "headcountSlots": 5,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1070",
+    "stage": "Offer",
+    "source": "Inbound",
+    "daysInStage": 31,
+    "rubricScore": 87,
+    "headcountSlots": 6,
+    "ageDays": 44,
+    "weekBucket": "W07",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1071",
+    "stage": "Applied",
+    "source": "Referral",
+    "daysInStage": 5,
+    "rubricScore": 90,
+    "headcountSlots": 2,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1072",
+    "stage": "Screen",
+    "source": "Referral",
+    "daysInStage": 11,
+    "rubricScore": 93,
+    "headcountSlots": 3,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1073",
+    "stage": "Technical",
+    "source": "Referral",
+    "daysInStage": 16,
+    "rubricScore": 72,
+    "headcountSlots": 4,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1074",
+    "stage": "Onsite",
+    "source": "Referral",
+    "daysInStage": 23,
+    "rubricScore": 75,
+    "headcountSlots": 5,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1075",
+    "stage": "Offer",
+    "source": "Referral",
+    "daysInStage": 31,
+    "rubricScore": 78,
+    "headcountSlots": 6,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1076",
+    "stage": "Applied",
+    "source": "Direct",
+    "daysInStage": 5,
+    "rubricScore": 81,
+    "headcountSlots": 2,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1077",
+    "stage": "Screen",
+    "source": "Direct",
+    "daysInStage": 11,
+    "rubricScore": 84,
+    "headcountSlots": 3,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1078",
+    "stage": "Technical",
+    "source": "Direct",
+    "daysInStage": 16,
+    "rubricScore": 87,
+    "headcountSlots": 4,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1079",
+    "stage": "Onsite",
+    "source": "Direct",
+    "daysInStage": 23,
+    "rubricScore": 90,
+    "headcountSlots": 5,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1080",
+    "stage": "Offer",
+    "source": "Direct",
+    "daysInStage": 31,
+    "rubricScore": 93,
+    "headcountSlots": 6,
+    "ageDays": 37,
+    "weekBucket": "W08",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1081",
+    "stage": "Applied",
+    "source": "Inbound",
+    "daysInStage": 5,
+    "rubricScore": 72,
+    "headcountSlots": 2,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1082",
+    "stage": "Screen",
+    "source": "Inbound",
+    "daysInStage": 11,
+    "rubricScore": 75,
+    "headcountSlots": 3,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1083",
+    "stage": "Technical",
+    "source": "Inbound",
+    "daysInStage": 16,
+    "rubricScore": 78,
+    "headcountSlots": 4,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1084",
+    "stage": "Onsite",
+    "source": "Inbound",
+    "daysInStage": 23,
+    "rubricScore": 81,
+    "headcountSlots": 5,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1085",
+    "stage": "Offer",
+    "source": "Inbound",
+    "daysInStage": 31,
+    "rubricScore": 84,
+    "headcountSlots": 6,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1086",
+    "stage": "Applied",
+    "source": "Referral",
+    "daysInStage": 5,
+    "rubricScore": 87,
+    "headcountSlots": 2,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1087",
+    "stage": "Screen",
+    "source": "Referral",
+    "daysInStage": 11,
+    "rubricScore": 90,
+    "headcountSlots": 3,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1088",
+    "stage": "Technical",
+    "source": "Referral",
+    "daysInStage": 16,
+    "rubricScore": 93,
+    "headcountSlots": 4,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1089",
+    "stage": "Onsite",
+    "source": "Referral",
+    "daysInStage": 23,
+    "rubricScore": 72,
+    "headcountSlots": 5,
+    "ageDays": 27,
+    "weekBucket": "W09",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1090",
+    "stage": "Offer",
+    "source": "Referral",
+    "daysInStage": 31,
+    "rubricScore": 75,
+    "headcountSlots": 6,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1091",
+    "stage": "Applied",
+    "source": "Direct",
+    "daysInStage": 5,
+    "rubricScore": 78,
+    "headcountSlots": 2,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1092",
+    "stage": "Screen",
+    "source": "Direct",
+    "daysInStage": 11,
+    "rubricScore": 81,
+    "headcountSlots": 3,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1093",
+    "stage": "Technical",
+    "source": "Direct",
+    "daysInStage": 16,
+    "rubricScore": 84,
+    "headcountSlots": 4,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1094",
+    "stage": "Onsite",
+    "source": "Direct",
+    "daysInStage": 23,
+    "rubricScore": 87,
+    "headcountSlots": 5,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1095",
+    "stage": "Offer",
+    "source": "Direct",
+    "daysInStage": 31,
+    "rubricScore": 90,
+    "headcountSlots": 6,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1096",
+    "stage": "Applied",
+    "source": "Inbound",
+    "daysInStage": 5,
+    "rubricScore": 93,
+    "headcountSlots": 2,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1097",
+    "stage": "Screen",
+    "source": "Inbound",
+    "daysInStage": 11,
+    "rubricScore": 72,
+    "headcountSlots": 3,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1098",
+    "stage": "Technical",
+    "source": "Inbound",
+    "daysInStage": 16,
+    "rubricScore": 75,
+    "headcountSlots": 4,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1099",
+    "stage": "Onsite",
+    "source": "Inbound",
+    "daysInStage": 23,
+    "rubricScore": 78,
+    "headcountSlots": 5,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1100",
+    "stage": "Offer",
+    "source": "Inbound",
+    "daysInStage": 31,
+    "rubricScore": 81,
+    "headcountSlots": 6,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1101",
+    "stage": "Applied",
+    "source": "Referral",
+    "daysInStage": 5,
+    "rubricScore": 84,
+    "headcountSlots": 2,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1102",
+    "stage": "Screen",
+    "source": "Referral",
+    "daysInStage": 11,
+    "rubricScore": 87,
+    "headcountSlots": 3,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1103",
+    "stage": "Technical",
+    "source": "Referral",
+    "daysInStage": 16,
+    "rubricScore": 90,
+    "headcountSlots": 4,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1104",
+    "stage": "Onsite",
+    "source": "Referral",
+    "daysInStage": 23,
+    "rubricScore": 93,
+    "headcountSlots": 5,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1105",
+    "stage": "Offer",
+    "source": "Referral",
+    "daysInStage": 31,
+    "rubricScore": 72,
+    "headcountSlots": 6,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1106",
+    "stage": "Applied",
+    "source": "Direct",
+    "daysInStage": 5,
+    "rubricScore": 75,
+    "headcountSlots": 2,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1107",
+    "stage": "Screen",
+    "source": "Direct",
+    "daysInStage": 11,
+    "rubricScore": 78,
+    "headcountSlots": 3,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1108",
+    "stage": "Technical",
+    "source": "Direct",
+    "daysInStage": 16,
+    "rubricScore": 81,
+    "headcountSlots": 4,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1109",
+    "stage": "Onsite",
+    "source": "Direct",
+    "daysInStage": 23,
+    "rubricScore": 84,
+    "headcountSlots": 5,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1110",
+    "stage": "Offer",
+    "source": "Direct",
+    "daysInStage": 31,
+    "rubricScore": 87,
+    "headcountSlots": 6,
+    "ageDays": 13,
+    "weekBucket": "W11",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1111",
+    "stage": "Applied",
+    "source": "Inbound",
+    "daysInStage": 5,
+    "rubricScore": 90,
+    "headcountSlots": 2,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1112",
+    "stage": "Screen",
+    "source": "Inbound",
+    "daysInStage": 11,
+    "rubricScore": 93,
+    "headcountSlots": 3,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1113",
+    "stage": "Technical",
+    "source": "Inbound",
+    "daysInStage": 16,
+    "rubricScore": 72,
+    "headcountSlots": 4,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1114",
+    "stage": "Onsite",
+    "source": "Inbound",
+    "daysInStage": 23,
+    "rubricScore": 75,
+    "headcountSlots": 5,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1115",
+    "stage": "Offer",
+    "source": "Inbound",
+    "daysInStage": 31,
+    "rubricScore": 78,
+    "headcountSlots": 6,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  },
+  {
+    "id": "REQ-1116",
+    "stage": "Applied",
+    "source": "Referral",
+    "daysInStage": 5,
+    "rubricScore": 81,
+    "headcountSlots": 2,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 3.9
+      },
+      {
+        "t": "T02",
+        "val": 4.45
+      },
+      {
+        "t": "T03",
+        "val": 5.0
+      },
+      {
+        "t": "T04",
+        "val": 5.55
+      },
+      {
+        "t": "T05",
+        "val": 6.1
+      },
+      {
+        "t": "T06",
+        "val": 3.9
+      },
+      {
+        "t": "T07",
+        "val": 4.45
+      },
+      {
+        "t": "T08",
+        "val": 5.0
+      },
+      {
+        "t": "T09",
+        "val": 5.55
+      },
+      {
+        "t": "T10",
+        "val": 6.1
+      },
+      {
+        "t": "T11",
+        "val": 3.9
+      },
+      {
+        "t": "T12",
+        "val": 4.45
+      }
+    ]
+  },
+  {
+    "id": "REQ-1117",
+    "stage": "Screen",
+    "source": "Referral",
+    "daysInStage": 11,
+    "rubricScore": 84,
+    "headcountSlots": 3,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 9.79
+      },
+      {
+        "t": "T02",
+        "val": 11.0
+      },
+      {
+        "t": "T03",
+        "val": 12.21
+      },
+      {
+        "t": "T04",
+        "val": 13.42
+      },
+      {
+        "t": "T05",
+        "val": 8.58
+      },
+      {
+        "t": "T06",
+        "val": 9.79
+      },
+      {
+        "t": "T07",
+        "val": 11.0
+      },
+      {
+        "t": "T08",
+        "val": 12.21
+      },
+      {
+        "t": "T09",
+        "val": 13.42
+      },
+      {
+        "t": "T10",
+        "val": 8.58
+      },
+      {
+        "t": "T11",
+        "val": 9.79
+      },
+      {
+        "t": "T12",
+        "val": 11.0
+      }
+    ]
+  },
+  {
+    "id": "REQ-1118",
+    "stage": "Technical",
+    "source": "Referral",
+    "daysInStage": 16,
+    "rubricScore": 87,
+    "headcountSlots": 4,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Open",
+    "series": [
+      {
+        "t": "T01",
+        "val": 16.0
+      },
+      {
+        "t": "T02",
+        "val": 17.76
+      },
+      {
+        "t": "T03",
+        "val": 19.52
+      },
+      {
+        "t": "T04",
+        "val": 12.48
+      },
+      {
+        "t": "T05",
+        "val": 14.24
+      },
+      {
+        "t": "T06",
+        "val": 16.0
+      },
+      {
+        "t": "T07",
+        "val": 17.76
+      },
+      {
+        "t": "T08",
+        "val": 19.52
+      },
+      {
+        "t": "T09",
+        "val": 12.48
+      },
+      {
+        "t": "T10",
+        "val": 14.24
+      },
+      {
+        "t": "T11",
+        "val": 16.0
+      },
+      {
+        "t": "T12",
+        "val": 17.76
+      }
+    ]
+  },
+  {
+    "id": "REQ-1119",
+    "stage": "Onsite",
+    "source": "Referral",
+    "daysInStage": 23,
+    "rubricScore": 90,
+    "headcountSlots": 5,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Reviewed",
+    "series": [
+      {
+        "t": "T01",
+        "val": 25.53
+      },
+      {
+        "t": "T02",
+        "val": 28.06
+      },
+      {
+        "t": "T03",
+        "val": 17.94
+      },
+      {
+        "t": "T04",
+        "val": 20.47
+      },
+      {
+        "t": "T05",
+        "val": 23.0
+      },
+      {
+        "t": "T06",
+        "val": 25.53
+      },
+      {
+        "t": "T07",
+        "val": 28.06
+      },
+      {
+        "t": "T08",
+        "val": 17.94
+      },
+      {
+        "t": "T09",
+        "val": 20.47
+      },
+      {
+        "t": "T10",
+        "val": 23.0
+      },
+      {
+        "t": "T11",
+        "val": 25.53
+      },
+      {
+        "t": "T12",
+        "val": 28.06
+      }
+    ]
+  },
+  {
+    "id": "REQ-1120",
+    "stage": "Offer",
+    "source": "Referral",
+    "daysInStage": 31,
+    "rubricScore": 93,
+    "headcountSlots": 6,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "reviewStatus": "Approved",
+    "series": [
+      {
+        "t": "T01",
+        "val": 37.82
+      },
+      {
+        "t": "T02",
+        "val": 24.18
+      },
+      {
+        "t": "T03",
+        "val": 27.59
+      },
+      {
+        "t": "T04",
+        "val": 31.0
+      },
+      {
+        "t": "T05",
+        "val": 34.41
+      },
+      {
+        "t": "T06",
+        "val": 37.82
+      },
+      {
+        "t": "T07",
+        "val": 24.18
+      },
+      {
+        "t": "T08",
+        "val": 27.59
+      },
+      {
+        "t": "T09",
+        "val": 31.0
+      },
+      {
+        "t": "T10",
+        "val": 34.41
+      },
+      {
+        "t": "T11",
+        "val": 37.82
+      },
+      {
+        "t": "T12",
+        "val": 24.18
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+name: CI Verify B1-11122 TalentPrism ATS Benchmark
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-evaluate-rubric:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies cleanly
+        working-directory: 03_reference_solution
+        run: npm ci
+      - name: TypeScript strict check & production Vite build
+        working-directory: 03_reference_solution
+        run: |
+          npm run typecheck
+          npm run build
+      - name: Install Playwright Chromium for headless evaluation
+        working-directory: 03_reference_solution
+        run: npx playwright install --with-deps chromium
+      - name: Run 36-point automated Visual/Functional/Quantitative rubric evaluator
+        run: node 04_rubric/evaluate.mjs
+      - name: Upload rendered verification screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: b1-11122-hiring-funnel-screenshots
+          path: docs/screenshots/*.png
