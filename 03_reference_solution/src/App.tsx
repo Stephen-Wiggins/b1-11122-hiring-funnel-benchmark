@@ -60,12 +60,12 @@ export default function App() {
   const maxWeekTotal = Math.max(1, ...weeklyBars.map((w) => w.total));
 
   const entityCounts = useMemo(() => {
+    const base = rowsWithOverrides.filter((r) => r.ageDays <= rangeDays && (selTier === "ALL" || r.source === selTier));
     const m: Record<string, number> = {};
     for (const e of ENTITIES) m[e] = 0;
-    for (const r of filtered) m[r.stage] = (m[r.stage] || 0) + 1;
+    for (const r of base) m[r.stage] = (m[r.stage] || 0) + 1;
     return m;
-  }, [filtered]);
-  const maxEnt = Math.max(1, ...Object.values(entityCounts));
+  }, [rowsWithOverrides, rangeDays, selTier]);
 
   const tierCounts = useMemo(() => {
     const m: Record<string, number> = {};
@@ -73,6 +73,14 @@ export default function App() {
     for (const r of filtered) m[r.source] = (m[r.source] || 0) + 1;
     return m;
   }, [filtered]);
+
+  const stageHeadcounts = useMemo(() => {
+    const m: Record<string, number> = {};
+    for (const ent of ENTITIES) m[ent] = 0;
+    for (const r of filtered) m[r.stage] = (m[r.stage] || 0) + r.headcountSlots;
+    return m;
+  }, [filtered]);
+  const maxStageVal = Math.max(1, ...Object.values(stageHeadcounts));
 
   const exportCsv = () => {
     const csv = buildExportCsv(filtered, threshold);
@@ -89,7 +97,7 @@ export default function App() {
       <header className="topbar" data-testid="topbar">
         <div>
           <h1>TalentPrism ATS</h1>
-          <div style={{ fontSize: 12, color: "#cbd5e1" }}>5 阶段转化漏斗与 12 周 Offer 达成率及招聘 SLA 滞留监控面板（100% 脱敏合成流水）</div>
+          <div style={{ fontSize: 12, color: "#cbd5e1" }}>5 阶段真实需求名额等比例转化漏斗与 12 周 Offer 达成率监控面板（100% 脱敏合成流水）</div>
         </div>
         <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
           <span className="pill-badge" data-testid="pill-badge">12-Week Live Telemetry</span>
@@ -194,30 +202,45 @@ export default function App() {
           </div>
 
           <div className="panel">
-            <strong style={{ display: "block", marginBottom: 8 }}>5 阶段招聘转化漏斗图（点击阶段按阶段联动筛选）</strong>
+            <strong style={{ display: "block", marginBottom: 8 }}>5 阶段实际名额同比例漏斗（按总名额比例绘图，零值独立渲染）</strong>
             <svg viewBox="0 0 520 190" width="520" height="190" data-testid="hero-domain-svg">
             {ENTITIES.map((ent, idx) => {
-              const cnt = entityCounts[ent] || 0;
+              const rowCnt = entityCounts[ent] || 0;
+              const slotSum = stageHeadcounts[ent] || 0;
               const isSelected = selEntity === "ALL" || selEntity === ent;
-              const w = Math.max(76, Math.round((340 - idx * 46) * (0.5 + 0.5 * (cnt / Math.max(1, maxEnt)))));
-              const x = Math.round((440 - w) / 2) + 20;
+              // Width is strictly 100% proportional to actual headcountSlots sum (zero idx decay; 0 renders zero!)
+              const barW = slotSum === 0 ? 0 : Math.round((slotSum / maxStageVal) * 340);
+              const x = Math.round((360 - barW) / 2) + 95;
               const fill = idx % 2 === 0 ? "#0f766e" : "#b45309";
               return (
                 <g
                   key={ent}
                   data-entity-item={ent}
-                  data-count={cnt}
+                  data-count={rowCnt}
+                  data-slot-sum={slotSum}
+                  data-funnel-width={barW}
                   style={{ opacity: isSelected ? 1 : 0.4, cursor: "pointer" }}
                   onClick={() => setSelEntity((cur) => (cur === ent ? "ALL" : ent))}
                 >
                   <rect x="4" y={10 + idx * 33} width="500" height="31" rx="4" fill="transparent" />
-                  <polygon
-                    data-funnel-stage={ent}
-                    points={`${x},${12 + idx * 33} ${x + w},${12 + idx * 33} ${x + w - 12},${39 + idx * 33} ${x + 12},${39 + idx * 33}`}
-                    fill={fill}
-                  />
                   <text x="10" y={30 + idx * 33} fontSize="11" fontWeight="700" fill="#1c1917">{ent}</text>
-                  <text x="240" y={30 + idx * 33} textAnchor="middle" fontSize="11" fontWeight="700" fill="#ffffff">{`${cnt} reqs`}</text>
+                  {slotSum === 0 ? (
+                    <g>
+                      <rect x="260" y={23 + idx * 33} width="2" height="6" fill="#94a3b8" />
+                      <text data-zero-stage={ent} x="275" y={30 + idx * 33} textAnchor="middle" fontSize="11" fill="#64748b">0 slots (Empty)</text>
+                    </g>
+                  ) : (
+                    <g>
+                      <polygon
+                        data-funnel-stage={ent}
+                        points={`${x},${12 + idx * 33} ${x + barW},${12 + idx * 33} ${Math.max(x, x + barW - 8)},${39 + idx * 33} ${Math.min(x + barW, x + 8)},${39 + idx * 33}`}
+                        fill={fill}
+                      />
+                      <text x="275" y={30 + idx * 33} textAnchor="middle" fontSize="11" fontWeight="700" fill={barW >= 68 ? "#ffffff" : "#1c1917"}>
+                        {`${slotSum} slots (${rowCnt})`}
+                      </text>
+                    </g>
+                  )}
                 </g>
               );
             })}
